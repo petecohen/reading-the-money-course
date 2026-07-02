@@ -1,0 +1,3 @@
+.DS_Store
+workbook/*.md
+!workbook/README.md

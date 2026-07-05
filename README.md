@@ -12,40 +12,34 @@ you already manage, because every company statement has a household twin:
 | Your banking app history | Cash flow statement |
 | Your net worth | Balance sheet |
 
-The course runs inside **Claude Code**, an AI tool from Anthropic that can
-talk with you *and* save files on your computer. Your tutor asks about your
-real numbers (rough guesses are fine — or use our sample person, Sam), teaches
-each concept through the thing you already know, and writes up what you build
-into a `workbook/` folder that's yours to keep.
+The course runs inside the **Claude app** for Mac and Windows, which can talk
+with you *and* save files on your computer. Your tutor asks about your real
+numbers (rough guesses are fine — or use our sample person, Sam), teaches each
+concept through the thing you already know, and writes up what you build into a
+`workbook/` folder that's yours to keep.
 
-No finance background needed. No technical skills needed. If you can type in
-a chat window, you can do this course.
+No finance background needed. No technical skills needed. No terminal. If you
+can type in a chat window, you can do this course.
 
 **Website & full setup guide:** https://reading-the-money.netlify.app/course
 **Part of:** [ECOH — the Employee and Community Ownership Hub](https://ecoh-au.netlify.app)
 
 ## Quick start
 
-1. **Get Claude** — a Claude Pro subscription (claude.ai) is the simplest way
-   to run Claude Code.
-2. **Install Claude Code** — instructions at
-   https://claude.com/claude-code (or see the step-by-step guide on our
-   website, written for people who've never opened a terminal).
-3. **Download this course** — click the green **Code** button above →
+1. **Get Claude** — sign up at [claude.ai](https://claude.ai) and get a paid
+   plan (Claude Pro is plenty), then install the **Claude desktop app** from
+   [claude.ai/download](https://claude.ai/download) and sign in.
+2. **Download this course** — click the green **Code** button above →
    **Download ZIP**, then unzip it somewhere easy, like your Documents folder.
-4. **Open a terminal in the course folder** and run:
+3. **Open the Claude app and click the `Code` tab** at the top (alongside
+   Chat and Cowork).
+4. **Connect this folder** — set the environment to **Local**, click
+   **Select folder**, and choose the course folder you just unzipped.
+5. **Type `/start`** in the message box and press enter. Just talk — the tutor
+   takes it from there. (Type `/` on its own to see every command.)
 
-   ```
-   claude
-   ```
-
-5. When Claude starts, type:
-
-   ```
-   /start
-   ```
-
-   …and just talk. The tutor takes it from there.
+The full picture-by-picture guide, written for complete beginners, is on the
+website: https://reading-the-money.netlify.app/course
 
 ## What's in here
 
